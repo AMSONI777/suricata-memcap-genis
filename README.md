@@ -322,4 +322,6 @@ Proofpoint Emerging Threats.
 
 ## Presentation
 
+YouTube Presentation Link: https://youtu.be/49T7O5EbyeE
+
 Final presentation slides: [PDF](slides/Blind_Under_Load_Final_Presentation.pdf) · [PowerPoint](slides/Blind_Under_Load_Final_Presentation.pptx)
